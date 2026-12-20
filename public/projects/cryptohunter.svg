@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 825" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="50" x2="1080" y2="820" gradientUnits="userSpaceOnUse"><stop stop-color="#130B24"/><stop offset="1" stop-color="#22133D"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(400 320 -320 400 610 380)" gradientUnits="userSpaceOnUse"><stop stop-color="#A855F7" stop-opacity=".22"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+    <linearGradient id="stroke" x1="270" y1="180" x2="880" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#C084FC"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  </defs>
+  <rect width="1200" height="825" rx="30" fill="url(#bg)"/><rect width="1200" height="825" rx="30" fill="url(#glow)"/>
+  <g opacity=".22" stroke="#A78BFA"><path d="M170 180h860M170 275h860M170 370h860M170 465h860M170 560h860M170 655h860"/><path d="M270 120v600M390 120v600M510 120v600M630 120v600M750 120v600M870 120v600"/></g>
+  <rect x="274" y="196" width="652" height="428" rx="26" fill="#0B1020" fill-opacity=".88" stroke="#6D28D9" stroke-opacity=".7" stroke-width="3"/>
+  <path d="M275 257h650" stroke="#6D28D9" stroke-opacity=".6" stroke-width="2"/>
+  <circle cx="314" cy="228" r="8" fill="#FB7185"/><circle cx="344" cy="228" r="8" fill="#FBBF24"/><circle cx="374" cy="228" r="8" fill="#4ADE80"/>
+  <text x="310" y="326" fill="#C084FC" font-family="ui-monospace,monospace" font-size="25">$ cryptohunter solve</text>
+  <text x="310" y="388" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="22">[+] detect: base64 → xor → flag</text>
+  <text x="310" y="444" fill="#67E8F9" font-family="ui-monospace,monospace" font-size="22">[+] analyze: candidate ranked</text>
+  <text x="310" y="500" fill="#A7F3D0" font-family="ui-monospace,monospace" font-size="22">[✓] CTF workflow · bounded</text>
+  <rect x="310" y="549" width="14" height="28" rx="3" fill="#C084FC"/>
+  <g fill="#A78BFA" opacity=".7"><circle cx="192" cy="275" r="5"/><circle cx="1006" cy="332" r="6"/><circle cx="1016" cy="592" r="4"/><circle cx="222" cy="608" r="5"/><circle cx="960" cy="172" r="4"/></g>
+  <text x="62" y="74" fill="#A78BFA" font-family="ui-monospace,monospace" font-size="18" letter-spacing="5">PYTHON / CTF ANALYSIS TOOLKIT</text>
+</svg>

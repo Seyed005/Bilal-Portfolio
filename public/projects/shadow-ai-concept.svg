@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 825" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="110" y1="60" x2="1080" y2="790" gradientUnits="userSpaceOnUse"><stop stop-color="#eef0f2"/><stop offset="1" stop-color="#d9dde1"/></linearGradient>
+    <linearGradient id="panel" x1="300" y1="250" x2="880" y2="570" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff" stop-opacity=".96"/><stop offset="1" stop-color="#e7eaed" stop-opacity=".78"/></linearGradient>
+    <linearGradient id="silver" x1="338" y1="288" x2="847" y2="542" gradientUnits="userSpaceOnUse"><stop stop-color="#a9b1ba"/><stop offset="1" stop-color="#737d88"/></linearGradient>
+    <filter id="shadow" x="180" y="140" width="840" height="570" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1200" height="825" rx="30" fill="url(#bg)"/>
+  <circle cx="610" cy="410" r="260" fill="#88929d" fill-opacity=".17" filter="url(#shadow)"/>
+  <text x="62" y="76" fill="#606973" font-family="ui-monospace,monospace" font-size="18" letter-spacing="4">SHADOW AI / PROPOSED GATEWAY FLOW</text>
+  <rect x="250" y="196" width="700" height="442" rx="30" fill="url(#panel)" stroke="#fff" stroke-width="3"/>
+  <g fill="#f8fafb" stroke="#b8c0c8" stroke-width="2">
+    <rect x="307" y="280" width="158" height="92" rx="18"/>
+    <rect x="521" y="280" width="158" height="92" rx="18"/>
+    <rect x="735" y="280" width="158" height="92" rx="18"/>
+    <rect x="427" y="446" width="158" height="92" rx="18"/>
+    <rect x="641" y="446" width="158" height="92" rx="18"/>
+  </g>
+  <g stroke="url(#silver)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M465 326h56m158 0h56M814 372v36H506v38m214-2v-36h94"/>
+    <path d="m509 318 12 8-12 8m202-16 12 8-12 8m-219 100 8 12 8-12m211-8 12-8-12-8"/>
+  </g>
+  <g fill="#39424c" font-family="ui-sans-serif,system-ui" font-size="17" font-weight="600" text-anchor="middle">
+    <text x="386" y="316"><tspan x="386">PROMPT &amp;</tspan><tspan x="386" dy="23">FILE INPUT</tspan></text>
+    <text x="600" y="316"><tspan x="600">RISK</tspan><tspan x="600" dy="23">SCREENING</tspan></text>
+    <text x="814" y="316"><tspan x="814">ALLOW /</tspan><tspan x="814" dy="23">SANITIZE / BLOCK</tspan></text>
+    <text x="506" y="480"><tspan x="506">APPROVED AI</tspan><tspan x="506" dy="23">GATEWAY</tspan></text>
+    <text x="720" y="480"><tspan x="720">OUTPUT REVIEW</tspan><tspan x="720" dy="23">&amp; AUDIT</tspan></text>
+  </g>
+  <rect x="394" y="574" width="412" height="35" rx="17.5" fill="#e2e6ea"/>
+  <text x="600" y="597" fill="#6b747e" font-family="ui-monospace,monospace" font-size="13" font-weight="600" letter-spacing="2" text-anchor="middle">ARCHITECTURE CONCEPT · NOT A PRODUCT SCREENSHOT</text>
+</svg>

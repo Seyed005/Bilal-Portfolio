@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - name: E2E — desktop navigation and theme
+        if: always()
+        run: npm run test:e2e -- --grep "desktop loads, navigates"
+      - name: E2E — hero identity and rotating role
+        if: always()
+        run: npm run test:e2e -- --grep "hero introduces Seyed Ismail Bilal"
+      - name: E2E — mobile menu focus and close
+        if: always()
+        run: npm run test:e2e -- --grep "mobile menu traps focus"
+      - name: E2E — command palette and certificate dialog
+        if: always()
+        run: npm run test:e2e -- --grep "command palette keyboard navigation"
+      - name: E2E — contact form and project navigation
+        if: always()
+        run: npm run test:e2e -- --grep "contact validation and project navigation"
+      - name: E2E — BILAL.OS application harness
+        if: always()
+        run: npm run test:e2e -- --grep "BILAL.OS isolated harness"
+      - name: E2E — responsive widths, themes, and motion
+        if: always()
+        run: npm run test:e2e -- --grep "responsive layouts, theme contrast"
+      - name: Complete Playwright suite
+        if: always()
+        run: npm run test:e2e
+      - name: Production build
+        if: always()
+        run: npm run build
+      - name: Upload Playwright failure artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-failure-artifacts-${{ github.run_id }}
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14

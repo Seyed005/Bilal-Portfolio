@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 825" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="825" gradientUnits="userSpaceOnUse"><stop stop-color="#07131D"/><stop offset="1" stop-color="#0D1B32"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(450 420 -420 450 320 220)" gradientUnits="userSpaceOnUse"><stop stop-color="#0EA5E9" stop-opacity=".22"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="220" x2="970" y1="220" y2="630" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect width="1200" height="825" rx="30" fill="url(#bg)"/><rect width="1200" height="825" rx="30" fill="url(#glow)"/>
+  <g opacity=".16" stroke="#94A3B8"><path d="M0 110h1200M0 220h1200M0 330h1200M0 440h1200M0 550h1200M0 660h1200M0 770h1200M120 0v825M240 0v825M360 0v825M480 0v825M600 0v825M720 0v825M840 0v825M960 0v825M1080 0v825"/></g>
+  <circle cx="600" cy="405" r="195" fill="#22D3EE" fill-opacity=".07" filter="url(#blur)"/>
+  <g stroke="url(#line)" stroke-width="4" opacity=".88"><path d="M264 225 530 352M264 225 370 582M530 352l286-130M530 352l278 244M370 582l438 14M816 222l-8 374"/></g>
+  <g fill="#0B1726" stroke="#67E8F9" stroke-width="4"><circle cx="264" cy="225" r="24"/><circle cx="530" cy="352" r="34"/><circle cx="816" cy="222" r="25"/><circle cx="370" cy="582" r="22"/><circle cx="808" cy="596" r="29"/></g>
+  <g fill="#67E8F9"><circle cx="264" cy="225" r="7"/><circle cx="530" cy="352" r="10"/><circle cx="816" cy="222" r="7"/><circle cx="370" cy="582" r="6"/><circle cx="808" cy="596" r="9"/></g>
+  <rect x="390" y="670" width="420" height="58" rx="16" fill="#0B1726" stroke="#164E63"/>
+  <text x="600" y="707" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace,monospace" font-size="22" letter-spacing="4">DISCOVER · ASSESS · VERIFY</text>
+  <text x="62" y="74" fill="#64748B" font-family="ui-monospace,monospace" font-size="18" letter-spacing="5">ISOLATED LAB / NETWORK MAP</text>
+</svg>
