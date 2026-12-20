@@ -1,7 +1,6 @@
 # BILAL — Offensive Security Portfolio
 
-A tactical editorial portfolio for a Computer Science student specializing in Cyber Security and pursuing penetration testing. Built with React and Vite, it presents hands-on learning, documented security projects, certificate discovery, and the original résumé PDF. The lightweight Three.js hero structure is lazy-loaded on wide screens; BILAL.OS retains its separate standalone Security Lab, public GitHub dashboard, and research tools.
-
+A tactical editorial portfolio for a Computer Science student specializing in Cyber Security and pursuing penetration testing. Built with React and Vite, it presents hands-on learning, documented security projects, certificate discovery, and the original résumé PDF. The lightweight Three.js hero structure is lazy-loaded on wide screens
 ## Stack
 
 - React 19, React Router, Vite 8, Tailwind CSS v4
